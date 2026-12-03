@@ -18,5 +18,9 @@ public class TestTraversal {
         //Inorder Traversal
         BinaryTreeInorderTraversal itrvsl = new BinaryTreeInorderTraversal();
         System.out.println(itrvsl.inorderTraversal(root));
+
+        //Preorder Traversal
+        BinaryTreePreorderTraversal ptrvsl = new BinaryTreePreorderTraversal();
+        System.out.println(ptrvsl.preorderTraversal(root));
     }
 }
