@@ -14,7 +14,8 @@ public class NodeDriver {
         fourth.next = fivth;
 
         // System.out.println(second);
-        AccesElementsForwaard.accessForward(head);
+        // ForwardTraverse.accessForward(head);
+        ForwardTraverse.accessForward2(head);
 
     }
 
