@@ -23,6 +23,8 @@ public class NodeDriver {
 
         System.out.println(GetFirst.getFirst(head));
         System.out.println(GetLast.getLast(head));
+        head = ClearLinkedList.clear(head);
+        ForwardTraverse.accessForward(head);
     }
 
 }
