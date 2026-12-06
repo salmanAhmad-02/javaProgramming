@@ -2,6 +2,7 @@ package singly;
 
 public class NodeDriver {
     public static void main(String[] args) {
+
         Node head = new Node(10);
         Node second = new Node(20);
         Node third = new Node(30);
@@ -15,8 +16,12 @@ public class NodeDriver {
 
         // System.out.println(second);
         // ForwardTraverse.accessForward(head);
-        ForwardTraverse.accessForward2(head);
+        // ForwardTraverse.accessForward2(head);
 
+        //BackwardAccess.accessBackward(head);
+
+
+        System.out.println(GetFirst.getFirst(head));
     }
 
 }
