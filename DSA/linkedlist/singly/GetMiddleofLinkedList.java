@@ -38,7 +38,7 @@ public class GetMiddleofLinkedList {
         System.out.println(head);
 
         ListNode mid = middleNode(head);
-        System.out.println(mid.val); //got 30 as middle 
+        System.out.println(mid);
 
     }
 }
