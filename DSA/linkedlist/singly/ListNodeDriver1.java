@@ -6,7 +6,6 @@ public class ListNodeDriver1 {
         ListNode head = ListNode.build(10,20,40,30,50);
 
         System.out.println(head);
-        
         ListNode newHead = ReverseLinkedList.reverseList(head);
 
         System.out.println(newHead);
