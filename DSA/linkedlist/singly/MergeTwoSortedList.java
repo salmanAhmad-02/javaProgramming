@@ -28,7 +28,7 @@ package singly;
 */
 public class MergeTwoSortedList {
 
-    private static ListNode mergeTwoLists(ListNode l1, ListNode l2){
+    public  static ListNode mergeTwoLists(ListNode l1, ListNode l2){
         ListNode mergedList = new ListNode(-1);
         ListNode curr = mergedList;
         while(l1 != null && l2 != null){
