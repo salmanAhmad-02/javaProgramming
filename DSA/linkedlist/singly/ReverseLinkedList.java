@@ -22,6 +22,7 @@ package singly;
 
 public class ReverseLinkedList {
 
+    //Recursive Approach
     public static ListNode reverseList(ListNode head){
         if(head == null || head.next == null){
             return head;
@@ -32,5 +33,28 @@ public class ReverseLinkedList {
         head.next = null;
 
         return newHead;
+    }
+
+    //Iterative Approach
+    public static ListNode reverseList2(ListNode head){
+        ListNode prev = null, curr = head, next = head;
+        while(curr != null){
+            next = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = next;
+        }
+        head = prev;
+        return head;
+    }
+    public static void main(String[] args) {
+        ListNode head = ListNode.build(12,23,34,45,10);
+        System.out.println(head);
+
+        head = reverseList(head);// reverse 
+        System.out.println(head);
+
+        head = reverseList2(head);// reversse back to original form
+        System.out.println(head);
     }
 }
