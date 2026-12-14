@@ -17,6 +17,10 @@ public class NumberExtractor {
 
         System.out.println("Total Number are : "+numCount);
         System.out.println("Largest Number is : "+largest);
+
+
+        int digitSum = getDigitSum(s1);
+        System.out.println("Total Digits sum is : "+ digitSum);
     }
     public static int getLargestNumber(String s){
         int num = 0, largestNumber = 0;
@@ -36,5 +40,14 @@ public class NumberExtractor {
             largestNumber = num;
         }
         return largestNumber;
+    }
+    public static int getDigitSum(String s){
+        int sum = 0;
+        for(int i = 0 ; i < s.length(); i++){
+            char c = s.charAt(i);
+            if(c >= 48 && c <= 57)
+                sum += c - 48;
+        }
+        return sum;
     }
 }
