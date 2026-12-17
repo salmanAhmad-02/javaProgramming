@@ -12,9 +12,9 @@ public abstract class Car implements Vehicle{
         this.brand = brand;
         this.topSpeed = topSpeed;
     }
-    public abstract void shiftGear();
-
+    
     public abstract void openTrunk();
 
     public abstract void changeDrivingMode();
+
 }

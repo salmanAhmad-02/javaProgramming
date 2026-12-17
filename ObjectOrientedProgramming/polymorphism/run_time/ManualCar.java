@@ -99,7 +99,6 @@ public class ManualCar extends Car{
         return handBrakeEngaged;
     }
 
-    @Override
     public void shiftGear() {
         if (!clutchPressed) {
             System.out.println("Press clutch before shifting gears.");
