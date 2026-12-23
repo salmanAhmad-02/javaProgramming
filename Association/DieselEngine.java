@@ -1,18 +1,7 @@
-public class DieselEngine implements Engine{
-
-    @Override
-    public void start() {
-        System.out.println("Diesel Engine Started");
-    }
-
-    @Override
-    public void stop() {
-        System.out.println("Diesel Engine Stops");
-    }
+public class DieselEngine extends BaseEngine{
 
     @Override
     public String getEngineType() {
-        return getClass().toString();
-    }
-    
+        return "Diesel Engine";
+    }   
 }

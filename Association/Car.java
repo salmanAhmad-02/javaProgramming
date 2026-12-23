@@ -1,25 +1,27 @@
+import java.util.Objects;
+
 public class Car {
 
     private String brand;
     private String name;
-    private Engine e;
+    private final Engine engine; 
 
-    public Car(String brand, String name, Engine e) {
+    public Car(String brand, String name, Engine engine) {
         this.brand = brand;
         this.name = name;
-        this.e = e;
+        this.engine = Objects.requireNonNull(engine);
     }
 
     public void startCar(){
-        e.start();
+        engine.start();
     }
 
     public void stopCar(){
-        e.stop();
+        engine.stop();
     }
 
     public String getCarEngine(){
-       return e.getEngineType();
+       return engine.getEngineType();
     }
 
     public String getBrand() {
