@@ -34,7 +34,7 @@ public class SpiralMatrix {
         while (left <= right && top <= bottum) {
 
             for (int i = left; i <= right; i++)
-                list.add(matrix[left][i]);
+                list.add(matrix[top][i]);
             top += 1;
             for (int i = top; i <= bottum; i++)
                 list.add(matrix[i][right]);
