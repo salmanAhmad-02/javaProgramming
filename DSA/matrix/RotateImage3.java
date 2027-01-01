@@ -7,7 +7,7 @@
 */
 public class RotateImage3 {
 
-    public static int[][] leftrotate(int[][] matrix){
+    public static int[][] leftRotate(int[][] matrix){
         if(matrix == null || matrix.length == 0){
             throw new IllegalArgumentException("Matrix is either null or empty !");
         }
@@ -38,7 +38,7 @@ public class RotateImage3 {
 
         PrintMatrix.print(matrix);
         System.out.println();
-        int[][] rotated = leftrotate(matrix);
+        int[][] rotated = leftRotate(matrix);
         PrintMatrix.print(rotated);
     }
     
